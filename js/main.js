@@ -30,7 +30,7 @@
   var cap = drive.querySelector('.drive-caption');
   var caps = [
     'Rolls in after a winter of salt, mud and back roads\u2026',
-    'Hand wash, wax, steam and extraction. Every inch.',
+    'Hand wash, wax, steam and extraction. Every detail.',
     'Rolls out obsessively clean. Tire shine and all.'
   ];
   var lastCap = -1, ticking = false;
