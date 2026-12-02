@@ -22,7 +22,7 @@
   var hero = document.querySelector('.hero');
   setTimeout(function(){ hero.classList.add('parked'); }, reduce ? 0 : 2700);
 
-  // scroll-driven: progress car + drive-through scene
+  // scroll-driven: progress bar + drive-through scene
   var drive = document.getElementById('drive');
   var car = drive.querySelector('.drive-car');
   var clean = car.querySelector('.clean');
@@ -40,7 +40,6 @@
     var sh = document.documentElement.scrollHeight - innerHeight;
     var p = sh > 0 ? Math.min(1, Math.max(0, scrollY / sh)) : 0;
     root.style.setProperty('--p', p.toFixed(4));
-    document.body.classList.toggle('scrolled', scrollY > 40);
     if(reduce) return;
 
     var r = drive.getBoundingClientRect();

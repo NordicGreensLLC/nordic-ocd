@@ -29,11 +29,9 @@ h3{font-size:1.9rem}
 .btn-sm{min-height:40px;padding:.5em 1em;font-size:.9rem}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
 
-/* progress car */
+/* scroll progress bar */
 .progress{position:fixed;left:0;right:0;bottom:0;height:4px;z-index:60;pointer-events:none}
 .progress-road{position:absolute;inset:0;background:linear-gradient(90deg,var(--aqua),var(--purple));transform-origin:left;transform:scaleX(var(--p,0))}
-.progress-car{position:absolute;bottom:3px;left:0;width:52px;height:auto;transform:translateX(calc(var(--p,0) * (100vw - 56px))) scaleX(-1);filter:drop-shadow(0 2px 4px #000);opacity:0;transition:opacity .3s}
-body.scrolled .progress-car{opacity:1}
 
 /* header */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(7,9,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
